@@ -75,20 +75,6 @@
   .nav-links { display: flex; gap: 28px; align-items: center; }
   .nav-links a { color: var(--text-muted); font-size: .9rem; transition: color .2s; }
   .nav-links a:hover { color: #fff; text-decoration: none; }
-  .nav-links .btn-nav {
-    background: var(--accent); color: #0a0e17; font-weight: 700;
-    padding: 7px 18px; border-radius: 100px; font-size: .85rem;
-    transition: opacity .2s;
-  }
-  .nav-links .btn-nav:hover { opacity: .85; text-decoration: none; }
-  .nav-links .btn-nav.buy-cta {
-    box-shadow: 0 0 0 1px rgba(56,189,248,.35), 0 10px 24px rgba(56,189,248,.28);
-    transition: opacity .2s, transform .2s, box-shadow .2s;
-  }
-  .nav-links .btn-nav.buy-cta:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 0 0 1px rgba(56,189,248,.5), 0 14px 28px rgba(56,189,248,.34);
-  }
   .lang-switch {
     background: transparent; border: 1px solid var(--border);
     color: var(--text-muted); font-size: .82rem; font-weight: 600;
@@ -495,7 +481,7 @@
   /* ─── Responsive ─── */
   @media (max-width: 600px) {
     .nav-links { gap: 14px; }
-    .nav-links a:not(.btn-nav) { display: none; }
+    .nav-links a { display: none; }
     .hero { padding: 90px 0 70px; }
     .features, .how, .demo, .aws, .trust, .cta { padding: 70px 0; }
   }
@@ -533,8 +519,6 @@
       <a href="#project" data-i18n="common.nav_installation">Installation</a>
       <a href="#verify" data-i18n="common.nav_verify">Verify</a>
       <a href="#troubleshoot" data-i18n="common.nav_troubleshoot">Troubleshoot</a>
-      <!-- <a href="https://github.com/szlaskidaniel/envguard" class="btn-nav">GitHub →</a> -->
- <a href="https://danielszlaski.lemonsqueezy.com/checkout/buy/dbf9e2f8-a6bb-44b3-bfa7-e243c63446bd?embed=1" class="lemonsqueezy-button btn-nav buy-cta" data-i18n="common.nav_buy">Buy EnvGuard Pro</a><script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
       <button class="lang-switch" id="langSwitch" aria-label="Switch language"></button>
     </div>
   </div>
